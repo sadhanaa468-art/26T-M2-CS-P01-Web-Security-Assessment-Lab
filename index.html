@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CYBERGUARD | Security Assessment Lab</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">CYBER<span>GUARD</span></div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="{{ url_for('dashboard') }}">Dashboard</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+
+        <div class="badge">
+            WEB SECURITY ASSESSMENT LAB
+        </div>
+
+        <h1>CYBERGUARD</h1>
+
+        <h2>Protect. Detect. Secure.</h2>
+
+        <p>
+            A modern web security assessment platform
+            designed to identify security weaknesses,
+            evaluate risks and strengthen application protection.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="{{ url_for('dashboard') }}" class="btn btn-primary">
+                Go to Dashboard →
+            </a>
+
+            <a href="#about" class="btn btn-secondary">
+                Learn More
+            </a>
+
+        </div>
+
+    </section>
+
+    <section class="features" id="features">
+
+        <h2>Our Security Modules</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <h3>Authentication Security</h3>
+                <p>Evaluate login protection and access control.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>API Security</h3>
+                <p>Review API authentication and input validation.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Risk Assessment</h3>
+                <p>Identify and categorize application security risks.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Security Reports</h3>
+                <p>Generate assessment summaries and security recommendations.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer id="about">
+        <p>CYBERGUARD © 2026</p>
+        <p>Protect. Detect. Secure.</p>
+        <p>Web Security Assessment Lab</p>
+    </footer>
+
+</body>
+</html>
